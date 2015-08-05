@@ -11,7 +11,7 @@ Active.
 Research and suggest the Google Maps API calls and options (for embedded maps and JS API) that we can use for the project.
 
 ### Suggestions
-Imanuel: I think we would need to use the markers and maybe the Info window. We can customize the marker as maybe the info window can show the tweet itself? 
+Imanuel: I think we would need to use the markers and maybe the Info window. We can customize the marker as maybe the info window can show the tweet itself? We also need to expose some sort of function that accepts Lat, Long. 
 
 
 
