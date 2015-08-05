@@ -7,7 +7,7 @@ Feel free to post something about yourself and learn about other team members on
 Active.
 
 ###Project Links:
-[Trello Board](https://trello.com/b/1THYsxFs/project-2-team-3)
+[Trello Board](https://trello.com/b/1THYsxFs/project-2-team-3) and [about out Trello board](About-the-Trello-Board).
 
 ###Current Team Task:
 Research and suggest the Google Maps API calls and options (for embedded maps and JS API) that we can use for the project.
