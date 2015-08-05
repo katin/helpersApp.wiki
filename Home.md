@@ -1,6 +1,8 @@
 #WeLearnJS Project 2 Team 3
 This Wiki space is for team members to discuss approaches, make suggestions for strategies and tactics, Q & A, and post resources for the project. Let's learn some JavaScripting!
 
+Feel free to post something about yourself and learn about other team members on the [TEAM MEMBERS](TEAM-MEMBERS) page.
+
 ###Project Status:
 Active.
 
