@@ -16,5 +16,11 @@ Research and suggest the Google Maps API calls and options (for embedded maps an
 Imanuel: I think we would need to use the markers and maybe the Info window. We can customize the marker as maybe the info window can show the tweet itself? We also need to expose some sort of function that accepts Lat, Long. 
 
 
+### Notes:
+Angelo: I think we can query cities and states also, not just longitudes and latitudes.
+"... &q=Space+Needle,Seattle+WA"
 
+https://www.google.com/maps/embed/v1/search
+  ?key=API_KEY
+  &q=record+stores+in+Seattle
 
